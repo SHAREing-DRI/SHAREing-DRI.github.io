@@ -1,7 +1,7 @@
 ---
 layout: blog
 permalink: /blogpost/continuous-integration/continuous-integration
-title: "Continuous integration"
+title: "Continuous integration - general overview"
 category: Tutorial
 subtitle: ""
 author: "Andrew Naden"
@@ -20,10 +20,10 @@ tags:
  - continuous-integration
 ---
 
-# Continuous integration
+# Continuous integration - general overview
 
 <!--toc:start-->
-- [Continuous integration](#continuous-integration)
+- [Continuous integration - general overview](#continuous-integration-general-overview)
   - [Introduction](#introduction)
     - [Definition](#definition)
     - [Pros](#pros)

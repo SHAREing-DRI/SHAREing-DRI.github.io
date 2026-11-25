@@ -1,6 +1,9 @@
 source "https://rubygems.org"
 
-gem "github-pages", group: :jekyll_plugins
+ruby File.read(".ruby-version").strip
+
+#gem "jekyll", "~> 4.4"
+gem "github-pages","233", group: :jekyll_plugins
 gem "tzinfo-data"
 gem "wdm", "~> 0.1.0" if Gem.win_platform?
 
@@ -21,4 +24,3 @@ group :jekyll_plugins do
   gem "jekyll-algolia"
   # gem "jekyll-mermaid"
 end
-
