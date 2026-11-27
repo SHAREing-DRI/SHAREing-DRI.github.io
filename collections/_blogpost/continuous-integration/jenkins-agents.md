@@ -29,6 +29,9 @@ id: 20261020125410
 <!--toc:start-->
 - [Running Jenkins agents on additional nodes](#running-jenkins-agents-on-additional-nodes)
   - [Prerequisites](#prerequisites)
+  - [Overview of where we are and next steps](#overview-of-where-we-are-and-next-steps)
+  - [A note about ssh](#a-note-about-ssh)
+  - [srun - scheduling with SLURM](#srun-scheduling-with-slurm)
 <!--toc:end-->
 
 > [!Note]
@@ -39,7 +42,44 @@ id: 20261020125410
 ## Prerequisites
 Please ensure you have followed the steps located at [this link to the Jenkins quickstart blog article](/blogpost/continuous-integration/jenkins-quickstart) or otherwise have a functioning Jenkins instance running on your machine. 
 
-## Overview of where we are
+## Overview of where we are and next steps
+Currently, we have a functioning Jenkins instance, with a Basic Pipeline which checks the references to a GitHub repository for changes, and if there are changes, checks out the new files, and runs a simple test with grep on the files. 
+Currently, the Pipeline runs on any agent, and as we haven't defined any additional agent, the agent that runs the pipeline is the agent built into the Jenkins controller. This agent runs on the node which the Jenkins controller is running on, and has all of the privileges of the user who started the Jenkins controller. 
+
+## A note about ssh
+Usually, Jenkins can be configured to authenticate an ssh connection with a public-private key pair, as you may not have access to the ssh config of the cluster you are running code on, we will assume that you are running Jenkins on a node in the cluster.
+
 
 ## srun - scheduling with SLURM
-## 
+SLURM and Jenkins are both capable of scheduling work, but without administrator access to compute nodes, we will need to operate both systems together to make use of additional compute resources. 
+
+Given that the Jenkins controller is running on the cluster, the Pipeline can be configured to submit jobs using the srun SLURM command. This is the simplest way to use a pipeline on a compute node, as the srun command will not return until the compute is complete, at which point the return code will match the highest return code of all the tasks executed. This corresponds exactly to what Jenkins will expect from a stage in a pipeline.
+
+We can modify the steps section inside the 'Test' stage of our pipeline script to run a simple `srun` command. Provided that our Jenkins folder (.jenkins in the user's home directory by default) is accessible from the compute nodes we do not need to change the 'Preparation' phase of the pipeline.
+
+Our new script looks like this:
+```java
+    pipeline {
+        agent any
+        stages {
+            stage('Preparation'){
+                steps {
+                    // Get some code from a GitHub repository, for this example, the website repository from SHAREing
+                    checkout scmGit(
+                    branches: [[name: 'main']],
+                    userRemoteConfigs: [[url: 'https://github.com/SHAREing-DRI/SHAREing-DRI.github.io']])
+                }
+            }
+            stage('Test') {
+                steps {
+                    // Run the test on a compute node using srun.
+                    // Simple pass/fail grep command
+                    sh 'srun --time=00:10:00 --mem=1G  grep -q "SHAREing" LICENSE'
+                }
+            }
+        }
+    }
+```
+
+> [!Note]
+> SFTC have previously provided a SLURM plugin for Jenkins as part of Technical Report RAL-TR-2019-007, however, this has not been updated in some time. Its functionality is very similar to individual srun commands inside a pipeline. 

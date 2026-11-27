@@ -45,7 +45,7 @@ tags:
 
 ## Introduction
 DISCLAIMER: It is important to note that while many aspects of continuous integration can be automated, fundamentally it is a system which must be adhered to by the developers of the software or tool in question in order to be useful. It is always possible to side step parts of a continuous integration system. While the automation of stages and tools can help make (CI) path of least resistance for developers, it is important to have a robust policy for access and practice data safety, in addition to any (CI) tests.
-[abc](abced)
+
 ### Definition
 Integrating changes to the software frequently, as well as ensuring that the integrated codebase is always left in a functioning/workable state. This can often be thought of as a practice of regular submitting of code changes, to a (shared) integration area with atomic commits that do not damage the  larger codebase; and the automated testing that verifies that any particular commit leaves the codebase in a functioning state. None of the process must be automated by definition however.
 
@@ -64,7 +64,6 @@ Integrating changes to the software frequently, as well as ensuring that the int
  - Incomplete features and code should not be submitted to the integration area. This can cause work to be lost, or make collaborative efforts more difficult, as only finished work is visible to the whole team.
  - Safety or assurance certifications may require a separate process which reduces the effectiveness of the CI system in relation to setup and maintenance costs.
  - Changing specification of external CI computation can result in cost, time, or functionality changes in a test suite.
- - See 
 
 ## Core requirements
 Shared integration area with regular testing of the program, either based on a regular interval or on changes to the integration area.
@@ -74,16 +73,16 @@ Examples include:
  - Pre and post hooks within the version control system. These can operate before and after commits, pushes etc.
 
 ### Version control system (VCS)
-     - Version control system  should allow for shared interaction and should be deterministic with respect to builds and tests.
-     - VCS should allow for combining commits, to allow for a local history to be combined into one atomic change before submission.
-### Build
+- Version control system  should allow for shared interaction and should be deterministic with respect to builds and tests.
+- VCS should allow for combining commits, to allow for a local history to be combined into one atomic change before submission.
+### Build system
  - Builds must be fast
     - Incremental builds can reduce build times, only rebuilding objects with rely on the files that were changed in the commit
     - Parallel builds reduce build time (but can increase cost of compute)
  - Builds must be automatic
-    - Single action builds, e.g. make <target>
+    - Single action builds, e.g. `make <target>`
     - Builds as part of the test process on push
- - Every submitted commit should be atomic (function as a single update) and should build
+ - Every submitted commit should be atomic (function as a single update) and should build without errors/warnings up to the project specified warning level.
  - Dependencies should be either bundled with the repository, or version pinned to guarantee operability
  - Build results should be public to the development team
 
@@ -95,7 +94,7 @@ Tools include:
  - Bazel
  - Shell scripting
 
-### Testing
+### Testing methodology
  - Unit tests should be specific, tests should test a particular piece of functionality narrowly.
  - Integration tests should be more general, and should test several parts of the program in concert.
  - Tests should be performed in as similar to production environment as possible (ideally a complete clone)
@@ -105,7 +104,7 @@ Tools include:
  - Tests should be deterministic, or, where randomness is required, should still have a deterministic pass/fail condition that is independent.
  - See structural concerns
 
-### Deployment
+### Deployment: automated and/or manual.
  - Successful builds can be automatically deployed to a nightly/develop branch, or to an internal test instance
     - This does not conflict with a particular release schedule, for example using semantic versioning, which may be produced during specific release windows
     - The successful build should be available to everyone internally, [see Build](#Build)

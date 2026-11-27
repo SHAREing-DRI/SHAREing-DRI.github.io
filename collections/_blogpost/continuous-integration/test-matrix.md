@@ -35,7 +35,7 @@ tags:
 A test matrix is a method of describing a collection of tests to be performed by a testing suite. The matrix is formed by enumerating through all the possible combinations of a given parameter set. 
 
 
-For example a test matrix for building a program with 2 supported operating system, with 2 different versions of gcc, and one version of clang yields 6 permutations.
+For example a test matrix for building a program with 2 supported operating systems, with 2 different versions of gcc, and one version of clang yields 6 permutations.
 
 - linux-gcc11
 - linux-gcc12
@@ -50,10 +50,10 @@ It is important to evaluate the set of tests that should be run at build time, b
 Given this, it may be important to stagger your testing protocol in order to only perform more expensive tests when necessary. For instance, the test system could look like:
 
 1. Attempt to commit code to repository -> pre-commit hook checks for lint errors and checks that code builds locally. 
-2. Attempt to push code to develop branch of remote repository
+2. Attempt to push code to develop branch of remote repository.
 3. Post push runner builds and runs test matrix confirming the program builds on supported systems, with the correct selection of libraries for various hardware options.
 4. Post push runner enumerates test matrix for short tests to confirm the program operates as expected.
-5. Attempt to merge to main -> Pre merge runner runs more in depth test that may be more computationally expensive
+5. Attempt to merge to main -> Pre merge runner runs more in depth test that may be more computationally expensive.
 6. Post merge, the resulting binary/website is deployed. 
 
 
