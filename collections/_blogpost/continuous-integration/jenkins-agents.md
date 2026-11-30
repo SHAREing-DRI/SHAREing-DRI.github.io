@@ -130,6 +130,10 @@ Upon running this pipeline (by pressing the Build Now button), we can examine th
 Each element, or cell of the matrix can be selected to see the parameters that that cell ran with, and the fail condition.
 
 
+Combining the matrix capability with the srun command, we can create a matrix of hardware configurations to request from SLURM for testing the program.
+
+
+
 ### Parameterising a pipeline
 A Jenkins pipeline can ingest parameters from User Input when a job is built. 
 
