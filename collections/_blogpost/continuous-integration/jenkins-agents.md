@@ -80,6 +80,11 @@ Our new script looks like this:
         }
     }
 ```
+###
+
+
+## Moving forward
+For information regarding OpenOnDemand and the Hamilton portal for continuous integration, stay tuned for the next blog post [link to new blog post TBD](/blogpost/continuous-integration/openondemand)
 
 > [!Note]
 > SFTC have previously provided a SLURM plugin for Jenkins as part of Technical Report RAL-TR-2019-007, however, this has not been updated in some time. Its functionality is very similar to individual srun commands inside a pipeline. 
