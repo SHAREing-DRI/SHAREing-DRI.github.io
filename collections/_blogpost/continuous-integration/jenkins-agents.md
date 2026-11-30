@@ -101,7 +101,7 @@ pipeline {
                     }
                     axis {
                         name 'FILE'
-                        values 'LICENSE', 'README'
+                        values 'LICENSE', 'README.md'
                     }
                 }
                 stages {
@@ -126,7 +126,9 @@ pipeline {
     }
 }
 ```
-Upon running this pipeline (by pressing the Build Now button), we can examine the outcome of the test matrix by pressing the Stages Button yielding this chart.![Test matrix outcomes for a simple grep based test for strings in files. There is a chart with a start and end point, as well as a series of six edges connecting the start and end point, through 6 copies of the preperation and test stages. 3 of the test stages have failed.](img/jenkins-test-matrix-result.png)
+Upon running this pipeline (by pressing the Build Now button), we can examine the outcome of the test matrix by pressing the Stages Button yielding this chart.![Test matrix outcomes for a simple grep based test for strings in files. There is a chart with a start and end point, as well as a series of six edges connecting the start and end point, through 6 copies of the preperation and test stages. 2 of the test stages have failed.](img/jenkins-test-matrix-result.png)
+Each element, or cell of the matrix can be selected to see the parameters that that cell ran with, and the fail condition.
+
 
 ### Parameterising a pipeline
 A Jenkins pipeline can ingest parameters from User Input when a job is built. 
