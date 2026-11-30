@@ -57,7 +57,7 @@ Given this, it may be important to stagger your testing protocol in order to onl
 6. Post merge, the resulting binary/website is deployed. 
 
 
-Different build and test systems describe the test matrix in different ways, but a common pattern is using a YAML configuration file which lists the various valid paramater settings for each parameter set. The matrix is then formed by the CI system to enumerate the combinations. 
+Different build and test systems describe the test matrix in different ways, but a common pattern is using a YAML configuration file which lists the various valid parameter sets. The matrix is then formed by the CI system to enumerate the combinations. 
 
 For example, a Github runner configuration could have the section:
 
