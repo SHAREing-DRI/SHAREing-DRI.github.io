@@ -80,11 +80,61 @@ Our new script looks like this:
         }
     }
 ```
-###
+### Creating a test matrix
+One of the advantages of the declarative pipeline syntax, is that we can define a test matrix[^1] using a series of axes, instead of manually computing the whole matrix.
 
+A test matrix can be created automatically using a series of `axis` directives, inside a matrix directive. 
+
+For example, returning to our simple grep test pipeline, we can add a matrix directive inside a top level stage called 'checkoutAndTest'
+
+```java
+pipeline {
+    agent none
+    stages {
+        stage('checkoutAndTest') {
+            matrix {
+                agent any
+                axes {
+                    axis {
+                        name 'STRING'
+                        values 'SHAREing', 'Durham', 'MIT'
+                    }
+                    axis {
+                        name 'FILE'
+                        values 'LICENSE', 'README'
+                    }
+                }
+                stages {
+                    stage('Preparation'){
+                        steps {
+                            // Get some code from a GitHub repository, for this example, the website repository from SHAREing
+                            checkout scmGit(
+                            branches: [[name: 'main']],
+                            userRemoteConfigs: [[url: 'https://github.com/SHAREing-DRI/SHAREing-DRI.github.io']])
+                        }
+                    }
+                    stage('Test') {
+                        steps {
+                            // Run the test on a Unix agent.
+                            // Simple pass/fail grep command
+                            sh 'grep -q ${STRING} ${FILE}'
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+```
+Upon running this pipeline (by pressing the Build Now button), we can examine the outcome of the test matrix by pressing the Stages Button yielding this chart.![Test matrix outcomes for a simple grep based test for strings in files. There is a chart with a start and end point, as well as a series of six edges connecting the start and end point, through 6 copies of the preperation and test stages. 3 of the test stages have failed.](img/jenkins-test-matrix-result.png)
+
+### Parameterising a pipeline
+A Jenkins pipeline can ingest parameters from User Input when a job is built. 
 
 ## Moving forward
 For information regarding OpenOnDemand and the Hamilton portal for continuous integration, stay tuned for the next blog post [link to new blog post TBD](/blogpost/continuous-integration/openondemand)
 
 > [!Note]
 > SFTC have previously provided a SLURM plugin for Jenkins as part of Technical Report RAL-TR-2019-007, however, this has not been updated in some time. Its functionality is very similar to individual srun commands inside a pipeline. 
+
+[^1]: For additional information on what a test matrix is, and why you would want to create one, please follow [this link to the test matrix blog article](/blogpost/continuous-integration/test-matrix)
