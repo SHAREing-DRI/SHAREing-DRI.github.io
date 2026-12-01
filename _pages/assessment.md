@@ -83,57 +83,6 @@ classes: wide
   margin-top: 1rem;
 }
 
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 2rem;
-  margin: 3rem auto;
-}
-
-.about-card {
-  background: #ffffff;
-  padding: 2rem 1.5rem;
-  border-top: 4px solid #68246d;
-  border-radius: 12px;
-  text-align: center;
-  box-shadow: 0 10px 18px rgba(0,0,0,0.05);
-  display:flex;
-  flex-direction: column;
-}
-
-.about-card img {
-  height: 140px;
-  width: auto;
-  object-fit: contain;  
-  flex-shrink: 0;
-  margin-bottom: 1rem;
-}
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 2rem;
-  margin: 3rem 0;
-}
-
-.about-card {
-  background: white;
-  border-radius: 12px;
-  padding: 2rem;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-  text-align: center;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.about-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
-}
-
-.about-card img {
-  height: 180px;
-  margin-bottom: 1rem;
-}
-
 .about-button {
   display: inline-block;
   margin-top: 1rem;
@@ -153,16 +102,60 @@ classes: wide
   transform: scale(1.05);
 }
 
+
+.about-card {
+  background: #ffffff;
+  padding: 2rem 1.5rem;
+  border-top: 4px solid #68246d;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.05);
+  display:flex;
+  flex-direction: column;
+}
+
+
+
+.about-card img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  filter: contrast(0.95) saturate(0.9) brightness(1.05);
+  image-rendering: auto;
+}
+
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 3fr));
+  gap: 2rem;
+  margin: 3rem;
+}
+
+.about-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 35px 55px rgba(0,0,0,0.3);
+}
+
+
+.about-button {
+  display: inline-block;
+  margin-top: 1rem;
+
 </style>
 
 <div class="assessment-header">
-  <h1>Performance Assessment</h1>
-  <p>
-    A core part of SHAREing's vision is performance analysis, with the aim of
-    building a performance assessment service. This page hosts materials and
-    resources on performance methodologies and tools for Research Technical
-    Professionals (RTPs) to begin producing performance assessments.
-</p>
+  <h1>Performance assessment</h1>
 </div>
 <div class="full-width-btn-container">
   <a class="full-width-btn" href="/assessment/submission">
@@ -170,115 +163,145 @@ classes: wide
   </a>
 </div>
 
-<h2>SHAREing guides</h2>
-<p> SHAREing produces guides on performance assessments and related topics which we make publically available. We have a living document which works as a guidebook on our experiences of building a performance assessment service. Benchmarking guidelines have also been produced to support developers in building effective benchmarks of their codes. </p>
+<h2>Assessment resources</h2>
+
+SHAREing is build a suite of resources to support users and developers to conduct performance assessments
 
 <section class="about-grid">
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Guidebook">
-    <h3>Performance assessment guidebook</h3>
-    <p>A draft guidebook on how to begin a performance assessment</p>
+    <img src="/assets/images/user-guide.jpg" alt="Guidebook">
+    <h3>Guidebook</h3>
+    <p>SHAREing's performance assessment guidebook to analyse software</p>
     <a href="/performance-assessment/guidebook" class="about-button">Explore</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Guidebook">
+    <img src="/assets/images/tools.jpg" alt="Tools">
+    <h3>Performance tools</h3>
+    <p>Overview of performance tools used in the assessment service</p>
+    <a href="/resources/assessment-software" class="about-button">Discover</a>
+  </div>
+
+  <div class="about-card">
+    <img src="/assets/images/report-data.png" alt="Guidelines">
     <h3>Benchmark guidelines</h3>
-    <p>A draft guidebook for designing and writing benchmarks</p>
+    <p>Guidelines on producing an effective benchmark of a codebase</p>
     <a href="/tasks/005_benchmark-guidelines" class="about-button">View</a>
   </div>
 
-  <div class="about-card">
-    <img src="/assets/images/tools.jpg" alt="Tools">
-    <h3>Performance Assessment Software List</h3>
-    <p>List of the various pieces of software that are required or helpful when doing a performance assessment</p>
-    <a href="/resources/assessment-software" class="about-button">View</a>
-  </div>
-
 </section>
 
-<h2>Performance Assessment repository</h2>
+  <div class="about-card">
+    <!--<img src="/assets/images/report-icon.png" alt="Template">-->
+    <h3>Assessment template</h3>
+    <p>Performance assessment reports are broken down into multiple sections and hosted in a public GitHub repository</p>
+    <a href="https://github.com/SHAREing-DRI/assessment-template#-shareing-performance-assessment-templates" class="about-button">Overview</a>
+    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/pre-assessment-report.md" class="about-button">Pre-assessment</a>
+    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/high-level-report.md" class="about-button">High-level assessment</a>
+  </div>
 
-The assessment-template repository contains the templates for performing a performance assessment of newly submitted software using the above form.
-These templates are used by assessors to evaluate the software across the assessment stages. 
-Currently the pre-assessment and high-level assessment stages are templated, and work is ongoing on the methodology for lower-level assessment stages.
 
-The high-level analysis is now at a stage in which it can be implemented and refined via user feedback.
-To get this process started we have created a template high-level report to allow digital Research Technical Professionals (dRTPs) to have a go at running some high-level assessments.
-
-The GitHub repository hosting the templates, Python scripts, and dependencies is linked below, along with the templates directly.
-Feedback for the notebook is welcomed via GitHub issues, or via merge requests with proposed features.
+<h2>Internal performance assessments</h2>
+The core RSE team of SHAREing continues to build up a portfolio of performance assessments linked below 
 
 <section class="about-grid">
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Assessment Framework Repository">
-    <h3>Performance assessment templates repository</h3>
-    <p>Repository containing the templates and Python scripts for data processing and graph generation</p>
-    <a href="https://github.com/SHAREing-DRI/assessment-template" class="about-button">Go to repository</a>
+    <!--<img src="/assets/images/logo.png" alt="x3d2 Report">-->
+    <h3>x3d2</h3>
+    <!--<p>A high-level performance report of x3d2</p>-->
+    <a href="https://github.com/SHAREing-DRI/assessment-of-x3d2/" class="about-button">Report</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Pre-assessment template">
-    <h3>Pre-assessment template</h3>
-    <p>Template used by assessors to evaluate submitted code before undertaking an assessment</p>
-    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/pre-assessment-report.md" class="about-button">Go to template</a>
+    <!--<img src="/assets/images/logo.png" alt="GROMACS Report">-->
+    <h3>GROMACS</h3>
+    <!--<p>A high-level performance report of GROMACS</p>-->
+    <a href="https://github.com/SHAREing-DRI/assessment-of-gromacs" class="about-button">Report</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="High-level assessment template">
-    <h3>High-level assessment template</h3>
-    <p>Template used by assessors to produce the high-level assessment</p>
-    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/high-level-report.md" class="about-button">Go to template</a>
+    <!--<img src="/assets/images/logo.png" alt="QuEST Report">-->
+    <h3>QuEST</h3>
+    <!--<p>A high-level performance report of QuEST</p>-->
+    <a href="https://github.com/SHAREing-DRI/assessment-of-quest" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="EAGLE Report">-->
+    <h3>EAGLE</h3>
+    <!--<p>A high-level performance report of EAGLE</p>-->
+    <a href="https://github.com/Fawada/assessment-of-eagle-rf/tree/main" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="Helpdesk Chatbot">-->
+    <h3>Helpdesk Chatbot</h3>
+    <!--<p>A high-level performance report of Helpdesk Chatbot</p>-->
+    <a href="https://github.com/Fawada/AI-helpdesk-chatbot-performance-analysis" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <h3>HemeLB (CPU)</h3>
+    <!--<p>A high-level performance report of HemeLB</p>-->
+    <a href="/reports/hemelb" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="ExaGRyPE Report">-->
+    <h3>ExaGRyPE</h3>
+    <!--<p>A high-level performance report of ExaGRyPE</p>-->
+    <a href="/reports/exagrype" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="LAMMPS Report">-->
+    <h3>LAMMPS</h3>
+    <!--<p>A high-level performance report of LAMMPS</p>-->
+    <a href="/reports/lammps" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="QE Report">-->
+    <h3>QE</h3>
+    <!--<p>A high-level performance report of Quantum Espresso</p>-->
+    <a href="/reports/quantum-espresso" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="BabelStream Report">-->
+    <h3>BabelStream</h3>
+    <!--<p>A high-level performance report of BabelStream</p>-->
+    <a href="/reports/babelstream" class="about-button">Report</a>
   </div>
 
 </section>
 
-<h2>Example Performance Assessments</h2>
-<p>Below are links to reports of completed performance assessments. These reports are using SHAREing's performance methodology which is in a very early stage of development.</p>
-
+<h2>SHAREing funded performance assessments</h2>
+Through [**Work Package 1**](/workpackages/workpackage-1/) SHAREing has funded several performance assessments of research codes
 <section class="about-grid">
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="BabelStream Report">
-    <h3>BabelStream Report</h3>
-    <p>A high-level performance report of BabelStream</p>
-    <a href="/reports/babelstream" class="about-button">View</a>
-  </div>
-
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="LAMMPS Report">
-    <h3>LAMMPS Report</h3>
-    <p>A high-level performance report of LAMMPS</p>
-    <a href="/reports/lammps" class="about-button">View</a>
-  </div>
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="QE Report">
-    <h3>Quantum Espresso Report</h3>
-    <p>A high-level performance report of Quantum Espresso</p>
-    <a href="/reports/quantum-espresso" class="about-button">View</a>
-  </div>
-
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="ExaGRyPE Report">
-    <h3>ExaGRyPE Report</h3>
-    <p>A high-level performance report of ExaGRyPE</p>
-    <a href="/reports/exagrype" class="about-button">View</a>
-  </div>
-  
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Celeritas Report">
+    <!--<img src="/assets/images/logo.png" alt="Celeritas Report">-->
     <h3>Celeritas</h3>
-    <p>Celeritas code assessment</p>
-    <a href="/assets/documents/SHAREing-mini-project-003--celeritas-code-assessment.html" class="about-button">View</a>
+    <!--<p>Celeritas code assessment</p>-->
+    <a href="/assets/documents/SHAREing-mini-project-003--celeritas-code-assessment.html" class="about-button">Report</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="HemeLB Report">
-    <h3>HemeLB Report</h3>
-    <p>A high-level performance report of HemeLB</p>
-    <a href="/reports/hemelb" class="about-button">View</a>
+    <!--<img src="/assets/images/logo.png" alt="CASTEP Report">-->
+    <h3>CASTEP</h3>
+    <!--<p>A high-level performance report of CASTEP</p>-->
+    <a href="https://github.com/OscarvanVuren/castep_bench" class="about-button">Report</a>
   </div>
-  
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="UKRN Report">-->
+    <h3>UKNR</h3>
+    <!--<p>A high-level performance report of UKRN</p>-->
+    <a href="https://github.com/UKNumericalRelativity/uknr-benchmarking-report" class="about-button">Report</a>
+  </div>
+
 </section>
+
