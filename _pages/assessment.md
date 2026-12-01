@@ -82,57 +82,6 @@ classes: wide
   font-size: 1.3rem;
   margin-top: 1rem;
 }
-<!--
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 2rem;
-  margin: 3rem auto;
-}
-
-.about-card {
-  background: #ffffff;
-  padding: 2rem 1.5rem;
-  border-top: 4px solid #68246d;
-  border-radius: 12px;
-  text-align: center;
-  box-shadow: 0 10px 18px rgba(0,0,0,0.05);
-  display:flex;
-  flex-direction: column;
-}
-
-.about-card img {
-  height: 140px;
-  width: auto;
-  object-fit: contain;  
-  flex-shrink: 0;
-  margin-bottom: 1rem;
-}
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 2rem;
-  margin: 3rem 0;
-}
-
-.about-card {
-  background: white;
-  border-radius: 12px;
-  padding: 2rem;
-  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-  text-align: center;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.about-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
-}
-
-.about-card img {
-  height: 180px;
-  margin-bottom: 1rem;
-}
 
 .about-button {
   display: inline-block;
@@ -152,7 +101,6 @@ classes: wide
   background: #4e1a53;
   transform: scale(1.05);
 }
--->
 
 
 .about-card {
@@ -263,7 +211,7 @@ The core RSE team of SHAREing continues to build up a portfolio of performance a
     <!--<img src="/assets/images/logo.png" alt="x3d2 Report">-->
     <h3>x3d2</h3>
     <!--<p>A high-level performance report of x3d2</p>-->
-    <a href="https://github.com/SHAREing-DRI/assessment-of-x3d2" class="about-button">Report</a>
+    <a href="https://github.com/SHAREing-DRI/assessment-of-x3d2/" class="about-button">Report</a>
   </div>
 
   <div class="about-card">
