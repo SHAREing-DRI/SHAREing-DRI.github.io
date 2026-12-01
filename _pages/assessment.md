@@ -82,7 +82,7 @@ classes: wide
   font-size: 1.3rem;
   margin-top: 1rem;
 }
-
+<!--
 .about-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -152,6 +152,57 @@ classes: wide
   background: #4e1a53;
   transform: scale(1.05);
 }
+-->
+
+
+.about-card {
+  background: #ffffff;
+  padding: 2rem 1.5rem;
+  border-top: 4px solid #68246d;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 18px rgba(0,0,0,0.05);
+  display:flex;
+  flex-direction: column;
+}
+
+
+
+.about-card img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+  filter: contrast(0.95) saturate(0.9) brightness(1.05);
+  image-rendering: auto;
+}
+
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 3fr));
+  gap: 2rem;
+  margin: 3rem;
+}
+
+.about-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 35px 55px rgba(0,0,0,0.3);
+}
+
+
+.about-button {
+  display: inline-block;
+  margin-top: 1rem;
 
 </style>
 
@@ -164,53 +215,44 @@ classes: wide
   </a>
 </div>
 
-<h2>SHAREing guides</h2>
+<h2>Assessment resources</h2>
+
+SHAREing is build a suite of resources to support users and developers to conduct performance assessments
 
 <section class="about-grid">
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Guidebook">
-    <h3>Performance guidebook</h3>
+    <img src="/assets/images/user-guide.jpg" alt="Guidebook">
+    <h3>Guidebook</h3>
+    <p>SHAREing's performance assessment guidebook to analyse software</p>
     <a href="/performance-assessment/guidebook" class="about-button">Explore</a>
-  </div>
-
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Guidebook">
-    <h3>Benchmark guidelines</h3>
-    <a href="/tasks/005_benchmark-guidelines" class="about-button">View</a>
   </div>
 
   <div class="about-card">
     <img src="/assets/images/tools.jpg" alt="Tools">
     <h3>Performance tools</h3>
+    <p>Overview of performance tools used in the assessment service</p>
     <a href="/resources/assessment-software" class="about-button">Discover</a>
   </div>
 
+  <div class="about-card">
+    <img src="/assets/images/report-data.png" alt="Guidelines">
+    <h3>Benchmark guidelines</h3>
+    <p>Guidelines on producing an effective benchmark of a codebase</p>
+    <a href="/tasks/005_benchmark-guidelines" class="about-button">View</a>
+  </div>
+
 </section>
 
-<h2>Performance Assessment repository</h2>
-
-<section class="about-grid">
-
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Assessment Framework Repository">
+    <!--<img src="/assets/images/report-icon.png" alt="Template">-->
     <h3>Assessment template</h3>
-    <a href="https://github.com/SHAREing-DRI/assessment-template" class="about-button">Go to repository</a>
+    <p>Performance assessment reports are broken down into multiple sections and hosted in a public GitHub repository</p>
+    <a href="https://github.com/SHAREing-DRI/assessment-template#-shareing-performance-assessment-templates" class="about-button">Overview</a>
+    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/pre-assessment-report.md" class="about-button">Pre-assessment</a>
+    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/high-level-report.md" class="about-button">High-level assessment</a>
   </div>
 
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Pre-assessment template">
-    <h3>Pre-assessment</h3>
-    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/pre-assessment-report.md" class="about-button">Go to template</a>
-  </div>
-
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="High-level assessment template">
-    <h3>High-level assessment</h3>
-    <a href="https://github.com/SHAREing-DRI/assessment-template/blob/main/high-level-report.md" class="about-button">View template</a>
-  </div>
-
-</section>
 
 <h2>Internal performance assessments</h2>
 The core RSE team of SHAREing continues to build up a portfolio of performance assessments linked below 
@@ -239,7 +281,20 @@ The core RSE team of SHAREing continues to build up a portfolio of performance a
   </div>
 
   <div class="about-card">
-    <!--"<img src="/assets/images/logo.png" alt="HemeLB Report">-->
+    <!--<img src="/assets/images/logo.png" alt="EAGLE Report">-->
+    <h3>EAGLE</h3>
+    <!--<p>A high-level performance report of EAGLE</p>-->
+    <a href="https://github.com/Fawada/assessment-of-eagle-rf/tree/main" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="Helpdesk Chatbot">-->
+    <h3>Helpdesk Chatbot</h3>
+    <!--<p>A high-level performance report of Helpdesk Chatbot</p>-->
+    <a href="https://github.com/Fawada/AI-helpdesk-chatbot-performance-analysis" class="about-button">Report</a>
+  </div>
+
+  <div class="about-card">
     <h3>HemeLB (CPU)</h3>
     <!--<p>A high-level performance report of HemeLB</p>-->
     <a href="/reports/hemelb" class="about-button">Report</a>

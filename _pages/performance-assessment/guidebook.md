@@ -57,7 +57,7 @@ classes: wide
 </div>
 <div class="full-width-btn-container">
   <a class="full-width-btn" href="/assets/pdfs/perf_analysis_workbook_brief.pdf">
-    🔎 Explore SHAREing's performance assessment guidebook
+    🔎 Explore the most recent release of our performance guidebook
   </a>
 </div>
 
@@ -85,6 +85,8 @@ We envisage the performance assessment methodology to be largely made of three s
 
 2) **High-level assessment:** calculating metrics that give an overview of the code's performance
 
+3) **Tailoring:** using our metrics and knowledge of hardware to better exploit the system we are using
+
 3) **Lower-level assessment:** guided by the high-level assessment, we dig down into the performance details
 
 We are happy to announce that an initial version of the **Pre-assessment** and **High-level assessment** are included in our guidebook as:
@@ -92,7 +94,7 @@ We are happy to announce that an initial version of the **Pre-assessment** and *
 * **Chapter 4: Preparation**
 * **Chapter 5: High-level first glance**
 
-respectively. These are still in development, but other parts of the assessment methodology are also starting to take shape throughout the guidebook, though are much earlier drafts.
+respectively. These are still in development, but other parts of the assessment methodology are also starting to take shape throughout the guidebook, though are much earlier drafts. For the most the release versions of the guidebook, please refer to the [Guidebook GitHub repository](https://github.com/SHAREing-DRI/Performance-Assessment-Guidebook).
 
 
 ## Acknowledgements
