@@ -241,6 +241,27 @@ Feedback for the notebook is welcomed via GitHub issues, or via merge requests w
 <section class="about-grid">
 
   <div class="about-card">
+    <img src="/assets/images/logo.png" alt="x3d2 Report">
+    <h3>x3d2 Report</h3>
+    <p>A high-level performance report of x3d2</p>
+    <a href="https://github.com/SHAREing-DRI/assessment-of-x3d2" class="about-button">View</a>
+  </div>
+
+  <div class="about-card">
+    <img src="/assets/images/logo.png" alt="GROMACS Report">
+    <h3>GROMACS Report</h3>
+    <p>A high-level performance report of GROMACS</p>
+    <a href="https://github.com/SHAREing-DRI/assessment-of-gromacs" class="about-button">View</a>
+  </div>
+
+  <div class="about-card">
+    <img src="/assets/images/logo.png" alt="QuEST Report">
+    <h3>QuEST Report</h3>
+    <p>A high-level performance report of QuEST</p>
+    <a href="https://github.com/SHAREing-DRI/assessment-of-quest" class="about-button">View</a>
+  </div>
+
+  <div class="about-card">
     <img src="/assets/images/logo.png" alt="BabelStream Report">
     <h3>BabelStream Report</h3>
     <p>A high-level performance report of BabelStream</p>
@@ -266,13 +287,6 @@ Feedback for the notebook is welcomed via GitHub issues, or via merge requests w
     <p>A high-level performance report of ExaGRyPE</p>
     <a href="/reports/exagrype" class="about-button">View</a>
   </div>
-  
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Celeritas Report">
-    <h3>Celeritas</h3>
-    <p>Celeritas code assessment</p>
-    <a href="/assets/documents/SHAREing-mini-project-003--celeritas-code-assessment.html" class="about-button">View</a>
-  </div>
 
   <div class="about-card">
     <img src="/assets/images/logo.png" alt="HemeLB Report">
@@ -282,3 +296,31 @@ Feedback for the notebook is welcomed via GitHub issues, or via merge requests w
   </div>
   
 </section>
+
+<h2>External Performance Assessments</h2>
+<p>SHAREing has funded external performance assessments of codes</p>
+<section class="about-grid">
+
+  <div class="about-card">
+    <img src="/assets/images/logo.png" alt="Celeritas Report">
+    <h3>Celeritas</h3>
+    <p>Celeritas code assessment</p>
+    <a href="/assets/documents/SHAREing-mini-project-003--celeritas-code-assessment.html" class="about-button">View</a>
+  </div>
+
+  <div class="about-card">
+    <img src="/assets/images/logo.png" alt="CASTEP Report">
+    <h3>CASTEP Report</h3>
+    <p>A high-level performance report of CASTEP</p>
+    <a href="https://github.com/OscarvanVuren/castep_bench" class="about-button">View</a>
+  </div>
+
+  <div class="about-card">
+    <img src="/assets/images/logo.png" alt="UKRN Report">
+    <h3>UKRN Report</h3>
+    <p>A high-level performance report of UKRN</p>
+    <a href="https://github.com/UKNumericalRelativity/uknr-benchmarking-report" class="about-button">View</a>
+  </div>
+
+</section>
+
