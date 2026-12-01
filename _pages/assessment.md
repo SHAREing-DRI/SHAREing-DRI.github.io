@@ -235,90 +235,91 @@ Feedback for the notebook is welcomed via GitHub issues, or via merge requests w
 
 </section>
 
-<h2>Example Performance Assessments</h2>
-<p>Below are links to reports of completed performance assessments. These reports are using SHAREing's performance methodology which is in a very early stage of development.</p>
+<h2>Internal performance assessments</h2>
+The core RSE team of SHAREing continues to build up a portfolio of performance assessments. Linked below are the assessments worked on so far.
 
 <section class="about-grid">
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="x3d2 Report">
+    <!--<img src="/assets/images/logo.png" alt="x3d2 Report">-->
     <h3>x3d2 Report</h3>
-    <p>A high-level performance report of x3d2</p>
+    <!--<p>A high-level performance report of x3d2</p>-->
     <a href="https://github.com/SHAREing-DRI/assessment-of-x3d2" class="about-button">View</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="GROMACS Report">
+    <!--<img src="/assets/images/logo.png" alt="GROMACS Report">-->
     <h3>GROMACS Report</h3>
-    <p>A high-level performance report of GROMACS</p>
+    <!--<p>A high-level performance report of GROMACS</p>-->
     <a href="https://github.com/SHAREing-DRI/assessment-of-gromacs" class="about-button">View</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="QuEST Report">
+    <!--<img src="/assets/images/logo.png" alt="QuEST Report">-->
     <h3>QuEST Report</h3>
-    <p>A high-level performance report of QuEST</p>
+    <!--<p>A high-level performance report of QuEST</p>-->
     <a href="https://github.com/SHAREing-DRI/assessment-of-quest" class="about-button">View</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="BabelStream Report">
-    <h3>BabelStream Report</h3>
-    <p>A high-level performance report of BabelStream</p>
-    <a href="/reports/babelstream" class="about-button">View</a>
+    <!--"<img src="/assets/images/logo.png" alt="HemeLB Report">-->
+    <h3>HemeLB Report</h3>
+    <!--<p>A high-level performance report of HemeLB</p>-->
+    <a href="/reports/hemelb" class="about-button">View</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="LAMMPS Report">
-    <h3>LAMMPS Report</h3>
-    <p>A high-level performance report of LAMMPS</p>
-    <a href="/reports/lammps" class="about-button">View</a>
-  </div>
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="QE Report">
-    <h3>Quantum Espresso Report</h3>
-    <p>A high-level performance report of Quantum Espresso</p>
-    <a href="/reports/quantum-espresso" class="about-button">View</a>
-  </div>
-
-  <div class="about-card">
-    <img src="/assets/images/logo.png" alt="ExaGRyPE Report">
+    <!--<img src="/assets/images/logo.png" alt="ExaGRyPE Report">-->
     <h3>ExaGRyPE Report</h3>
-    <p>A high-level performance report of ExaGRyPE</p>
+    <!--<p>A high-level performance report of ExaGRyPE</p>-->
     <a href="/reports/exagrype" class="about-button">View</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="HemeLB Report">
-    <h3>HemeLB Report</h3>
-    <p>A high-level performance report of HemeLB</p>
-    <a href="/reports/hemelb" class="about-button">View</a>
+    <!--<img src="/assets/images/logo.png" alt="LAMMPS Report">-->
+    <h3>LAMMPS Report</h3>
+    <!--<p>A high-level performance report of LAMMPS</p>-->
+    <a href="/reports/lammps" class="about-button">View</a>
   </div>
-  
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="QE Report">-->
+    <h3>Quantum Espresso Report</h3>
+    <!--<p>A high-level performance report of Quantum Espresso</p>-->
+    <a href="/reports/quantum-espresso" class="about-button">View</a>
+  </div>
+
+  <div class="about-card">
+    <!--<img src="/assets/images/logo.png" alt="BabelStream Report">-->
+    <h3>BabelStream Report</h3>
+    <!--<p>A high-level performance report of BabelStream</p>-->
+    <a href="/reports/babelstream" class="about-button">View</a>
+  </div>
+
 </section>
 
-<h2>External Performance Assessments</h2>
-<p>SHAREing has funded external performance assessments of codes</p>
+<h2>SHAREing funded performance assessments</h2>
+Through [**Work Package 1**](/workpackages/workpackage-1/), SHAREing has funded several performance assessments of research codes
 <section class="about-grid">
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="Celeritas Report">
-    <h3>Celeritas</h3>
-    <p>Celeritas code assessment</p>
+    <!--<img src="/assets/images/logo.png" alt="Celeritas Report">-->
+    <h3>Celeritas Report</h3>
+    <!--<p>Celeritas code assessment</p>-->
     <a href="/assets/documents/SHAREing-mini-project-003--celeritas-code-assessment.html" class="about-button">View</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="CASTEP Report">
+    <!--<img src="/assets/images/logo.png" alt="CASTEP Report">-->
     <h3>CASTEP Report</h3>
-    <p>A high-level performance report of CASTEP</p>
+    <!--<p>A high-level performance report of CASTEP</p>-->
     <a href="https://github.com/OscarvanVuren/castep_bench" class="about-button">View</a>
   </div>
 
   <div class="about-card">
-    <img src="/assets/images/logo.png" alt="UKRN Report">
+    <!--<img src="/assets/images/logo.png" alt="UKRN Report">-->
     <h3>UKRN Report</h3>
-    <p>A high-level performance report of UKRN</p>
+    <!--<p>A high-level performance report of UKRN</p>-->
     <a href="https://github.com/UKNumericalRelativity/uknr-benchmarking-report" class="about-button">View</a>
   </div>
 
