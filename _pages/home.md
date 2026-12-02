@@ -245,6 +245,8 @@ header:
 }
 </style>
 <div class="home">
+
+<!--
 <section class="banner banner--champions">
 <div class="banner-text">
 <span class="banner-label">Applications closed</span>
@@ -253,6 +255,10 @@ header:
 </div>
 <a href="/champions/hpc-champions" class="banner-button">Find out more</a>
 </section>
+
+-->
+
+
 <section class="banner banner--pathway">
 <div class="banner-text">
 <span class="banner-label">New resource</span>
