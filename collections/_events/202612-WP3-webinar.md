@@ -10,7 +10,6 @@ image: assets/images/logo.png
 project-type: Webinar
 web-page: https://events.teams.microsoft.com/event/be35efc7-868d-4c07-8098-be54be1b18a5@7250d88b-4b68-4529-be44-d59a2d8a6f94
 location: Online
-summary: At this Work Package 3 (Professional Skills Training) Open Meeting, we will discuss and, where appropriate, approve the new tasks proposed for the work package.
 ---
 
 ## Event information

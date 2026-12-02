@@ -1,13 +1,13 @@
 ---
 layout: default
-title: Events
+title: Past Events
 permalink: /past-events/
 ---
 
 <style>
 
 .events-page {
-  padding: 3rem 1rem;
+  padding: 2rem 1rem;
 }
 
 .container {
@@ -16,88 +16,133 @@ permalink: /past-events/
 }
 
 
+/* ---------- Header ---------- */
+
 .events-header {
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
 }
 
 .events-header h1 {
-  font-size: 2.5rem;
-  margin-bottom: 0.5rem;
+  font-size: 2.2rem;
+  margin-bottom: 0.3rem;
 }
 
 .events-header p {
   color: #666;
-  font-size: 1.1rem;
+  font-size: 1rem;
+  margin: 0;
 }
 
+
+/* ---------- Grid ---------- */
 
 .events-grid {
   display: grid;
-  gap: 2rem;
+  grid-auto-rows: 1fr;          /* all cards match the tallest one */
+  gap: 1.2rem;
 }
 
+
+/* ---------- Card ---------- */
 
 .event-card {
   display: grid;
-  grid-template-columns: 260px 1fr;
-  gap: 1.5rem;
+  grid-template-columns: 340px 1fr;  
+  gap: 1.2rem;
+  min-height: 220px;                
   border: 1px solid #e6e6e6;
-  border-radius: 12px;
+  border-radius: 10px;
   overflow: hidden;
   background: #fff;
   transition: all 0.25s ease;
+  cursor: pointer;
 }
 
 .event-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
 }
 
 
-.event-image {
+/* ---------- Image ---------- */
+
+.event-image,
+.event-image-placeholder {
   display: block;
-  height: 100%;
+  position: relative;
   overflow: hidden;
 }
 
+/* image fills the column without making the card taller */
 .event-image img {
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-.event-body {
-  padding: 1.2rem 1.2rem 1.2rem 0;
+.event-image-placeholder {
+  background: #f0f0f0;
 }
 
 
-.event-meta {
-  font-size: 0.85rem;
-  color: #777;
-  margin-bottom: 0.5rem;
+/* ---------- Body ---------- */
 
+.event-body {
+  display: flex;
+  flex-direction: column;
+  padding: 0.9rem 1rem 0.9rem 0;
+}
+
+.event-tags {
+  margin-bottom: 0.3rem;
+}
+
+.tag {
+  display: inline-block;
+  background: #f0f0f0;
+  color: #555;
+  padding: 2px 8px;
+  margin-right: 4px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+}
+
+.event-meta {
+  font-size: 0.8rem;
+  color: #777;
+  margin: 0;
   background: transparent !important;
   padding: 0 !important;
-
 }
 
 .event-dates {
-  margin-right: 1rem;
-  font-weight: 500;
-  font-size: 2rem;
+  display: block;
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.3;
 }
 
 .event-location {
   color: #999;
   display: block;
-  margin-top: 1rem;
+  margin-top: 0.15rem;
 }
 
 
+/* ---------- Title (max 2 lines) ---------- */
+
 .event-title {
-  margin: 0.3rem 0 0.6rem;
-  font-size: 1.3rem;
+  margin: 0.4rem 0 0.3rem;
+  font-size: 1.4rem;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .event-title a {
@@ -110,37 +155,34 @@ permalink: /past-events/
 }
 
 
+/* ---------- Summary (max 2 lines) ---------- */
+
 .event-summary {
   color: #444;
-  margin-bottom: 0.8rem;
-  line-height: 1.5;
+  margin: 0 0 0.6rem;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 
-.event-tags {
-  margin-top: 0.5rem;
-}
-
-.tag {
-  display: inline-block;
-  background: #f0f0f0;
-  color: #555;
-  padding: 4px 10px;
-  margin-right: 6px;
-  border-radius: 999px;
-  font-size: 0.75rem;
-}
+/* ---------- Buttons ---------- */
 
 .event-button {
   display: inline-block;
-  margin-top: 1rem;
-  padding: 10px 14px;
-  background: #111;
-  color: #fff;
+  padding: 6px 12px;
   text-decoration: none;
-  border-radius: 8px;
-  font-size: 0.9rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  line-height: 1.2;
+  white-space: nowrap;
   transition: all 0.2s ease;
+  background: transparent;
+  border: 1px solid #111;
+  color: #111;
 }
 
 .event-button:hover {
@@ -148,75 +190,57 @@ permalink: /past-events/
   transform: translateY(-1px);
   color: #ffffff;
 }
-.event-card {
-  cursor: pointer;
+
+/* "Find out more" sits at the bottom of the card, left-aligned */
+.event-body .event-button {
+  margin-top: auto;
+  align-self: flex-start;
 }
 
-.event-button {
-  background: transparent;
-  border: 1px solid #111;
-  color: #111;
-}
-
-.event-button {
-  display: inline-block;
-  margin-top: 1rem;
-  padding: 10px 14px;
-  text-decoration: none;
-  border-radius: 8px;
-  font-size: 0.9rem;
-  transition: all 0.2s ease;
-  background: transparent;
-  border: 1px solid #111;
-  color: #111;
-}
-
+/* "Browse past events" button above the grid */
 .button-past {
- display: flex;
-  margin-top: 1rem;
-    margin-bottom: 1rem;
-    text-align: center;
-}
-
-.button-past a {
-   text-align: center;
+  display: inline-block;
+  margin: 0 0 1.2rem;
 }
 
 
-.event-button:hover {
-  background: #333;
-  transform: translateY(-1px);
-  color: #ffffff;
-}
-
-
+/* ---------- Mobile ---------- */
 
 @media (max-width: 700px) {
-  .event-card {
-    grid-template-columns: 1fr;
+  .events-grid {
+    grid-auto-rows: auto;
   }
 
-  .event-image img {
-    height: 140px;
+
+  .event-image,
+  .event-image-placeholder {
+    height: 200px;                   
   }
+
+
 
   .event-body {
-    padding: 1rem;
+    padding: 0.9rem;
+  }
+
+  .event-body .event-button {
+    margin-top: 0.6rem;
   }
 }
 
 </style>
+
 <section class="events-page">
   <div class="container">
 
     <header class="events-header">
-      <h1>Events</h1>
+      <h1>Past Events</h1>
       <p>Workshops, conferences, and activities involving SHAREing members.</p>
     </header>
-    
+
     <a class="event-button button-past" href="/events/">
-  Browse upcoming events
-</a>
+      Browse upcoming events
+    </a>
 
     <div class="events-grid">
 
@@ -229,27 +253,25 @@ permalink: /past-events/
 
   {% if event_end <= today %}
 
-    
-
     <article class="event-card">
 
       {% if event.image %}
         <a href="{{ event.url }}" class="event-image">
           <img src="{{ event.image | relative_url }}" alt="{{ event.title }}">
         </a>
+      {% else %}
+        <div class="event-image-placeholder"></div>
       {% endif %}
 
       <div class="event-body">
-      
-              {% if event.categories %}
+
+        {% if event.categories %}
           <div class="event-tags">
             {% for category in event.categories %}
               <span class="tag">{{ category }}</span>
             {% endfor %}
           </div>
         {% endif %}
-        
-        
 
         <div class="event-meta">
 
@@ -284,17 +306,13 @@ permalink: /past-events/
           </p>
         {% endif %}
 
-
-        
         <a class="event-button" href="{{ event.url }}">
-  Find out more
-</a>
+          Find out more
+        </a>
 
       </div>
 
     </article>
-
-  
 
   {% endif %}
 

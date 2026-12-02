@@ -10,7 +10,6 @@ image: assets/images/logo.png
 project-type: Webinar
 web-page: https://events.teams.microsoft.com/event/09120304-bf74-44bb-a1d4-8506d72df8aa@7250d88b-4b68-4529-be44-d59a2d8a6f94?source=copyLinkLegacyShareLinkDialog
 location: Online
-summary: At this Work Package 2 (Technical Training) Open Meeting, we will discuss and, where appropriate, approve the new tasks proposed for the work package.
 ---
 
 ## Event information
