@@ -5,7 +5,9 @@ date: 2025-10-01
 image: https://images.pexels.com/photos/12899191/pexels-photo-12899191.jpeg?auto=compress&cs=tinysrgb&fm=webp&w=600
 summary: 
 workpackage: "wp1.3"
-status: progress
+status: completed
+outputs_url: https://github.com/UKNumericalRelativity/uknr-benchmarking-report/
+date: 2026-11-20
 person:
   name: Eugene Lim
   role: Professor of Theoretical Physics
