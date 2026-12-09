@@ -50,34 +50,25 @@ classes: wide
 
 
 .task-card .wp {
- display: inline-flex;
+  display: inline-flex;
   align-items: center;
-
-  padding: 0.45rem 1rem;
-  margin-bottom: 1rem;
-
+  margin: 0 0 .6rem;         
+  padding: .45rem 1rem;
   border-radius: 999px;
-
-  background: rgba(255,255,255,0.14);
-  backdrop-filter: blur(10px);
-
-  border: 1px solid rgba(255,255,255,0.18);
-
-
-  font-size: 0.78rem;
+  background: rgba(104,36,109,.1);
+  border: 1px solid rgba(104,36,109,.2);
+  color: #68246d;
+  font-size: .78rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: .08em;
   text-transform: uppercase;
-
-  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
 }
 
-
 .task-card h3 {
+  margin: 0 0 1rem;         
   font-size: 1.15rem;
-  margin-bottom: 1rem;
-  color: #68246d;
   line-height: 1.4;
+  color: #68246d;
 }
 
 
@@ -85,6 +76,12 @@ classes: wide
   display: flex;
   align-items: center;
   gap: 0.8rem;
+}
+
+.task-people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
   margin-top: auto;
 }
 
@@ -187,33 +184,25 @@ If you are interested in contributing similar work, please explore our current <
 
           <h3>{{ task.title }}</h3>
 
-          {% if task.person.name %}
-          <div class="task-person">
+          {% if task.people %}
+  {% assign people = task.people %}
+{% elsif task.person %}
+  {% assign people = "" | split: "," | push: task.person %}
+{% endif %}
 
-            {% if task.person.image %}
-              <img 
-                src="{{ task.person.image }}" 
-                alt="{{ task.person.name }}"
-                class="task-profile-pic"
-              >
-            {% endif %}
-
-            <div class="task-person-info">
-
-              <div class="name">
-                {{ task.person.name }}
-              </div>
-
-              {% if task.person.institution %}
-                <div class="institution">
-                  {{ task.person.institution }}
-                </div>
-              {% endif %}
-
-            </div>
-
-          </div>
-          {% endif %}
+{% if people %}
+<div class="task-people">
+  {% for p in people %}
+    <div class="task-person">
+      {% if p.image %}<img src="{{ p.image }}" alt="{{ p.name }}" class="task-profile-pic">{% endif %}
+      <div class="task-person-info">
+        <div class="name">{{ p.name }}</div>
+        {% if p.institution %}<div class="institution">{{ p.institution }}</div>{% endif %}
+      </div>
+    </div>
+  {% endfor %}
+</div>
+{% endif %}
 
         </div>
 
