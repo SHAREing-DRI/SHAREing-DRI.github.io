@@ -5,6 +5,7 @@ layout: champions
 image: https://images.pexels.com/photos/5124874/pexels-photo-5124874.jpeg?auto=compress&cs=tinysrgb&fm=webp&w=600
 summary: 
 workpackage: "wp4.1"
+date: 2026-09-01
 status: completed
 outputs_url: https://durham.readthedocs.io/en/latest/museum/index.html
 person:
