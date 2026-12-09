@@ -6,6 +6,7 @@ image: https://images.pexels.com/photos/5124874/pexels-photo-5124874.jpeg?auto=c
 summary: 
 workpackage: "wp4.1"
 status: completed
+outputs_url: https://durham.readthedocs.io/en/latest/museum/index.html
 person:
   name: Alastair Basden
   role: Director of COSMA
