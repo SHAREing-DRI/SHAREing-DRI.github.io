@@ -416,6 +416,62 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
 .tl-report-link::after { content: ""; position: absolute; inset: 0; }
 .tl-report:hover .tl-report-link { text-decoration: underline; }
 
+/* ---------- Past training dropdowns ---------- */
+.tl-past {
+  overflow: hidden;
+  border: 1px solid var(--tl-border);
+  border-radius: 12px;
+  background: #ffffff;
+}
+.tl-past details + details { border-top: 1px solid var(--tl-border); }
+.tl-past summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  list-style: none;
+  color: var(--tl-navy);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.3;
+}
+.tl-past summary::-webkit-details-marker { display: none; }
+.tl-past summary::after {
+  content: "";
+  flex-shrink: 0;
+  width: .55rem;
+  height: .55rem;
+  border-right: 2px solid var(--tl-purple);
+  border-bottom: 2px solid var(--tl-purple);
+  transform: rotate(45deg);
+  transition: transform .2s ease;
+}
+.tl-past details[open] > summary::after { transform: rotate(-135deg); }
+.tl-past summary:hover { background: var(--tl-soft); }
+.tl-past summary:focus-visible {
+  outline: 3px solid var(--tl-purple);
+  outline-offset: -3px;
+}
+.tl-past-date {
+  display: block;
+  margin-top: .15rem;
+  color: var(--tl-muted);
+  font-size: .85rem;
+  font-weight: 400;
+}
+.tl-past-body {
+  padding: 0 1.25rem 1.25rem;
+  color: var(--tl-muted);
+  font-size: .92rem;
+}
+.tl-past-body p { margin: 0 0 .8rem; max-width: 62ch; }
+.tl-past-body a { color: var(--tl-purple) !important; font-weight: 700; }
+@media (prefers-reduced-motion: reduce) {
+  .tl-past summary::after { transition: none; }
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 720px) {
   .tl-header h1 { font-size: 1.8rem; }
@@ -472,6 +528,7 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
 <nav class="tl-nav" aria-label="On this page">
 <a href="#upcoming-events">Upcoming training</a>
 <a href="#resources">Learning resources</a>
+<a href="#past-training">Past training</a>
 <a href="#reports">Past event reports</a>
 </nav>
 </header>
@@ -488,24 +545,6 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
   </div>
 
 
-  <article class="tl-event">
-    <time class="tl-date" datetime="2026-12-15/2026-12-17">
-      <span class="tl-date-days">7-8</span>
-      <span class="tl-date-month">Dec 2026</span>
-    </time>
-
-    <div class="tl-event-content">
-      <h3>Building a RAG AI Assistant for Your Research</h3>
-      <p>
-        The Institute for Data Science (IDAS) at Durham University is hosting a two-day, hands-on workshop designed to help researchers from any discipline understand how large language models (LLMs) work and learn how to build local LLM-powered tools using their own research data.
-      </p>
-      <a href="https://www.durham.ac.uk/research/institutes-and-centres/data-science/events/upcoming-events/workshop--building-a-rag-ai-assistant-for-your-research/"
-         class="tl-button">
-        Register to attend
-        <span aria-hidden="true">→</span>
-      </a>
-    </div>
-  </article>
 
 
   <article class="tl-event">
@@ -536,7 +575,7 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
     </time>
 
     <div class="tl-event-content">
-      <h3>55th VI-HPS Tuning Workshop</h3>
+      <h3>54th VI-HPS Tuning Workshop</h3>
       <p>
         Four days of hands-on training with leading performance analysis tools, alongside an introduction to the performance engineering cycle, a systematic approach to analysing and improving application performance.
       </p>
@@ -564,9 +603,9 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
 <div class="tl-resource-media"><img src="/assets/images/isc26/pic1.jpeg" alt="" loading="lazy"></div>
 <div class="tl-resource-body">
 <div class="tl-tag">Funding</div>
-<h3>Become a HPC Champions</h3>
+<h3>HPC Champions</h3>
 <p>Our new initiative helps digital Research Technical Professionals build deeper expertise through structured, personalised learning. First up: Performance Analysis, with a VI-HPS workshop in Durham, 17-20 May 2027. </p>
-<a href="/champions/hpc-champions" class="tl-link">Find out more and apply</a>
+<a href="/champions/hpc-champions" class="tl-link">Find out more</a>
 </div>
 </article>
 
@@ -618,7 +657,29 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
 </div>
 </section>
 
+<section id="past-training">
+<div class="tl-section-head">
+<h2>Past training events</h2>
+<p>Look back at training we have already run.</p>
+</div>
 
+<div class="tl-past">
+
+<details>
+<summary>
+<span>Building a RAG AI Assistant for Your Research
+<span class="tl-past-date">7-8 Dec 2026</span></span>
+</summary>
+<div class="tl-past-body">
+<p>The Institute for Data Science (IDAS) at Durham University is hosting a two-day, hands-on workshop designed to help researchers from any discipline understand how large language models (LLMs) work and learn how to build local LLM-powered tools using their own research data.</p>
+ <a href="https://shareing-dri.github.io/events/202612_RAG-AI-assistant-workshop/">See more</a>
+</div>
+</details>
+
+
+
+</div>
+</section>
 
 
 
@@ -635,8 +696,8 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
 <div class="tl-report-media"><img src="/assets/logos/SwanseaUniversity.svg" alt="Swansea University" loading="lazy"></div>
 <div>
 <h3>Performance and Utilisation Monitoring Workshop</h3>
-<p>Report on our Performance and Utilisation Monitoring of Accelerated Compute workshop.</p>
-</div>
+<!-- <p>Report on our Performance and Utilisation Monitoring of Accelerated Compute workshop.</p>-->
+</div> 
 <a href="/assets/pdfs/performance-utilisation-monitoring-report.pdf" class="tl-report-link">Read the report</a>
 </article>
 
@@ -645,7 +706,7 @@ background: linear-gradient(to top, #68246D, rgba(104, 36, 109, 0.45));
 <div class="tl-report-media"><img src="/assets/events-banner/correctness.png" alt="Durham, VI-HPS, UCL" loading="lazy"></div>
 <div>
 <h3>Correctness and Debugging Workshop</h3>
-<p>Report on our Correctness and Debugging workshop series.</p>
+<!--<p>Report on our Correctness and Debugging workshop series.</p>-->
 </div>
 <a href="/events/202511-correctness-workshop" class="tl-report-link">Read the report</a>
 </article>
