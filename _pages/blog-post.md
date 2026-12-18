@@ -56,7 +56,7 @@ classes: wide
 .about-card img {
   width: 300px;
   height: 200px;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: 12px;
   filter: contrast(0.95) saturate(0.9) brightness(1.05);
   image-rendering: auto;
@@ -223,7 +223,11 @@ classes: wide
   {% for post in sorted_posts %}
     <div class="about-card">
       {% if post.hero_image and post.hero_image != "" %}
-        <img src="{{ post.hero_image }}" alt="{{ post.title }}">
+        {% if post.hero_alt and post.hero_alt != "" %}
+        <img src="{{ post.hero_image }}" alt="{{ post.hero_alt }}" id="hero_image">
+        {% else %}
+          <img src="{{ post.hero_image }}" alt="{{ post.title }}">
+        {% endif %}
       {% endif %}
       {% if post.category == "External" %}
         <span class="external-badge">External</span>

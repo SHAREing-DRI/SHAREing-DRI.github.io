@@ -434,7 +434,11 @@ sidebar: false
 
     {% if page.hero_image %}
     <div class="blog-hero-image">
-      <img src="{{ page.hero_image }}" alt="{{ page.title }}">
+        {% if page.hero_alt and page.hero_alt != "" %}
+          <img src="{{ page.hero_image }}" alt="{{ page.hero_alt }}" id="hero_image">
+        {% else %}
+          <img src="{{ page.hero_image }}" alt="{{ page.title }}" id="hero_image">
+        {% endif %}
     </div>
     {% endif %}
 
