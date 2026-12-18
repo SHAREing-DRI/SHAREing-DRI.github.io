@@ -6,7 +6,10 @@ image: https://images.pexels.com/photos/5408005/pexels-photo-5408005.jpeg?auto=c
 summary: 
 workpackage: "wp1.2"
 added: new
-status: progress
+status: completed
+date: 2026-12-17
+outputs_url: /assets/documents/task-035-report.pdf
+outputs_label: View report
 person:
   name: You Lu
   institution: STFC Scientific Computing
